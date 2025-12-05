@@ -1,6 +1,6 @@
 import { combineReducers, configureStore } from "@reduxjs/toolkit";
 import authSlice from "./authSlice";
-import jobSlice from "./jobSlice";
+import jobSlice from "./JobSlice.js"; // ✅ FIXED CASE
 import {
   persistStore,
   persistReducer,
@@ -39,4 +39,5 @@ const store = configureStore({
       },
     }),
 });
+
 export default store;
