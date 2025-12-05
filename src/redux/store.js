@@ -1,6 +1,8 @@
 import { combineReducers, configureStore } from "@reduxjs/toolkit";
-import authSlice from "./authSlice";
 import jobSlice from "./JobSlice.js"; // ✅ FIXED CASE
+import authSlice from "./authSlice";
+import companySlice from "./companySlice";
+import applicationSlice from "./applicationSlice";
 import {
   persistStore,
   persistReducer,
@@ -12,8 +14,6 @@ import {
   REGISTER,
 } from "redux-persist";
 import storage from "redux-persist/lib/storage";
-import companySlice from "./companySlice";
-import applicationSlice from "./applicationSlice";
 
 const persistConfig = {
   key: "root",
